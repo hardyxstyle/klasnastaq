@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <title>Учителски панел | Класна стая+</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/app.js"></script>
+
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="index.html">
+    <span class="logo-mark">+</span>
+    <span>Класна стая+</span>
+  </a>
+  <nav>
+    <a href="courses.html">Курсове</a>
+    <a href="student-dashboard.html">Ученик</a>
+    <a href="teacher-dashboard.html">Учител</a>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="dashboard-head">
+    <div>
+      <span class="badge">Учителски панел</span>
+      <h1>Управление на уроци и задачи</h1>
+      <p>Добавяй материали, проверявай предадени работи и следи напредъка на учениците.</p>
+    </div>
+  </section>
+
+  <section class="teacher-grid">
+    <form class="panel">
+      <h2>Добави урок</h2>
+      <input placeholder="Заглавие на урока">
+      <select>
+        <option>КМИТ · 7. клас</option>
+        <option>ИТ · 8. клас</option>
+        <option>Информатика · 11. клас</option>
+      </select>
+      <textarea placeholder="Кратко описание"></textarea>
+      <button type="button" class="btn primary">Запази урок</button>
+    </form>
+
+    <div class="panel">
+      <h2>Предадени работи</h2>
+      <div class="submission"><strong>Мария Иванова</strong><span>Лична уеб страница · чака проверка</span></div>
+      <div class="submission"><strong>Георги Петров</strong><span>Видео проект · върнато с коментар</span></div>
+      <div class="submission"><strong>Никол Димитрова</strong><span>HTML задача · оценено</span></div>
+    </div>
+  </section>
+</main>
+<footer>Класна стая+ · Учител</footer>
+</body>
+</html>
